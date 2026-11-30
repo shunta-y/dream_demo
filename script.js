@@ -1,5 +1,5 @@
 const FIXED_PROMPT_TEMPLATE = `
-睡眠データを参考に、夢の予測・日々のアドバイス・それらの根拠・データ上の注意事項を日本語で作成してください。
+睡眠データを参考に、夢の推測・日々のアドバイス・それらの根拠・データ上の注意事項を日本語で作成してください。
 夢は創作的な推測として扱い、実際の夢や出来事を断定しないでください。
 データに存在しない情報は補わず、不確かな点を明記してください。
 
@@ -76,7 +76,7 @@ function startDemo() {
 
   transitionTimer = window.setTimeout(() => {
     loadingTitle.textContent = "夢の物語を準備中";
-    loadingMessage.textContent = "睡眠データの取得が完了しました。AIが昨夜の夢を予測しています…";
+    loadingMessage.textContent = "睡眠データの取得が完了しました。AIが昨夜の夢を推測しています…";
 
     transitionTimer = window.setTimeout(() => {
       renderResult();
