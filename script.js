@@ -82,8 +82,8 @@ function startDemo() {
       renderResult();
       showView(resultView);
       window.scrollTo({ top: 0, behavior: "smooth" });
-    }, 1500);
-  }, 1500);
+    }, 4500);
+  }, 3000);
 }
 
 function resetDemo() {
